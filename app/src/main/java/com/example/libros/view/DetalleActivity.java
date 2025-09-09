@@ -1,5 +1,6 @@
 package com.example.libros.view;
 
+import android.content.Intent;
 import android.os.Bundle;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -27,6 +28,15 @@ public class DetalleActivity extends AppCompatActivity {
         binding.txtDescripcion.setText(descripcion);
         binding.imgPortadaLibro.setImageResource(imagenResId);
 
-       
+        binding.btnAccion.setOnClickListener(v -> {
+            Intent intent = new Intent(DetalleActivity.this, MainActivity.class);
+            intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+
+            startActivity(intent);
+
+            finish();
+        });
+
+
     }
 }
