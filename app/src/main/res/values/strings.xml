@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Libros</string>
+    <string name="hint_buscar">Ingrese título del libro</string>
+    <string name="btn_buscar">Buscar</string>
+    <string name="btn_volver">Inicio</string>
+    <string name="portada_del_libro">Portada del libro</string>
+    <string name="descripcion">Descripción:</string>
+</resources>
